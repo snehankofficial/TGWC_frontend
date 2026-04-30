@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+    <title>TGWC: Water Services Company</title>
+
+    <!-- Fav Icon -->
+    <link rel="icon" href="assets/img/logo/logo-TGWC.png" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/font-awesome-all.css" rel="stylesheet">
+    <link href="assets/css/flaticon.css" rel="stylesheet">
+    <link href="assets/css/owl.css" rel="stylesheet">
+    <link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
+    <link href="assets/css/animate.css" rel="stylesheet">
+    <link href="assets/css/jquery-ui.css" rel="stylesheet">
+
+
+
+    <!-- CSS -->
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <link href="assets/css/owl.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <div id="header"></div>
+       <!-- INDUSTRIES WE SERVE -->
+
+    <section class="gallery-section centred container-fluid py-4 py-md-5" style="margin-top:120px">
+        <div class="auto-container container">
+
+            <div class="sec-title text-center mb-4 mb-md-5">
+                <h2 class="fw-bold">INDUSTRIES WE SERVE</h2>
+            </div>
+
+            <section class="gmgr-serve position-relative">
+
+                <div class="gmgr-serve-carousel owl-carousel">
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/we-serve-1.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Commercial</h3>
+                        </div>
+                    </div>
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/we-serve-5.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Educational</h3>
+                        </div>
+                    </div>
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/factories.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Industries</h3>
+                        </div>
+                    </div>
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/we-serve-2.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Healthcare</h3>
+                        </div>
+                    </div>
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/we-serve-4.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Hospitality</h3>
+                        </div>
+                    </div>
+
+                    <div class="gmgr-serve-item">
+                        <img src="assets/img/home/INDUSTRIES-WE-SERVE/we-serve-3.webp" alt=""
+                            class="img-fluid w-100 rounded">
+                        <div class="gmgr-serve-content text-center mt-2">
+                            <h3 class="mb-0">Residential</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="gmgr-serve-nav">
+                    <button class="gmgr-serve-prev">←</button>
+                    <button class="gmgr-serve-next">→</button>
+                </div>
+
+            </section>
+        </div>
+    </section>
+
+    <!-- ENDS HERE -->
+
+      <div id="footer"></div>
+
+    <script src="js/load.js"></script>
+
+    <!-- ================= JS FILES (VERY IMPORTANT) ================= -->
+
+    <!-- 1. jQuery -->
+    <script src="assets/js/jquery.js"></script>
+
+    <!-- 2. Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- 3. Owl Carousel -->
+    <script src="assets/js/owl.js"></script>
+
+    <!-- 4. Other plugins -->
+    <script src="assets/js/wow.js"></script>
+
+    <!-- 5. Main script -->
+    <script src="assets/js/script.js"></script>
+
+    <!-- 6. Dynamic Header/Footer Loader -->
+    <script src="js/load.js"></script>
+
+
+
+
+    <!-- ================= CUSTOM INIT ================= -->
+
+    <script>
+        $(document).ready(function () {
+
+            // Hero Slider
+            $(".gmgr-hero-carousel").owlCarousel({
+                items: 1,
+                loop: true,
+                autoplay: true,
+                nav: false,
+                dots: true
+            });
+
+            // Custom buttons
+            $(".gmgr-hero-next").click(function () {
+                $(".gmgr-hero-carousel").trigger('next.owl.carousel');
+            });
+
+            $(".gmgr-hero-prev").click(function () {
+                $(".gmgr-hero-carousel").trigger('prev.owl.carousel');
+            });
+
+        });
+
+        $(document).ready(function () {
+
+            $('.four-item-carousel').owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: false,
+                dots: false,
+
+                autoplay: true,
+                autoplayTimeout: 2000,
+                autoplayHoverPause: true,
+
+                smartSpeed: 800,
+
+                responsive: {
+                    0: { items: 2 },
+                    600: { items: 3 },
+                    1000: { items: 4 }
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>

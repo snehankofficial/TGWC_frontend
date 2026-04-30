@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<title>FAQ â€” Water Management Services | TGWC</title>
+
+<!-- Fav Icon -->
+<link rel="icon" href="assets/img/logo/logo-TGWC.png" type="image/x-icon">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Spartan:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<!-- Stylesheets -->
+<link href="assets/css/font-awesome-all.css" rel="stylesheet">
+<link href="assets/css/flaticon.css" rel="stylesheet">
+<link href="assets/css/owl.css" rel="stylesheet">
+<link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
+<link href="assets/css/animate.css" rel="stylesheet">
+<link href="assets/css/jquery-ui.css" rel="stylesheet">
+
+<!-- Bootstrap & Main CSS -->
+<link href="assets/css/bootstrap.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/responsive.css" rel="stylesheet">
+
+<!-- FAQ Schema Markup for Google SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What water treatment services do you provide?","acceptedAnswer":{"@type":"Answer","text":"We provide end-to-end water management services including Annual Maintenance Contracts (AMC) and Operation & Maintenance (O&M) for Water Treatment Plants (WTP), Effluent Treatment Plants (ETP), Sewage Treatment Plants (STP), and Filtration/Fluoride Treatment Plants (FTP)."}},
+    {"@type":"Question","name":"What is the difference between AMC and O&M?","acceptedAnswer":{"@type":"Answer","text":"AMC is a scheduled service agreement for preventive maintenance at defined intervals. O&M is a comprehensive contract where our trained operators run the plant on a day-to-day basis, handling all operations and maintenance."}},
+    {"@type":"Question","name":"Is an STP mandatory for residential societies?","acceptedAnswer":{"@type":"Answer","text":"Yes. As per NGT orders, STPs are mandatory for residential colonies generating more than 10 KLD of sewage and commercial establishments above threshold floor area."}},
+    {"@type":"Question","name":"What pollution control board compliance do you help with?","acceptedAnswer":{"@type":"Answer","text":"We support full compliance with CPCB and SPCB requirements including maintaining effluent quality, submitting monthly/annual returns, managing OCEMS connectivity, coordinating lab testing, and assisting during PCB inspections."}}
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --green: #1ea05e;
+    --dark-green: #0d6b3e;
+    --light-green: #52d48a;
+    --accent-green: #2ecc8a;
+    --text-dark: #1c2b3a;
+    --text-muted: #5a7184;
+    --border-light: #dde8f0;
+    --bg-light: #f8fbff;
+  }
+
+  body { background: var(--bg-light); color: var(--text-dark); font-family: 'Open Sans', sans-serif; }
+  h1, h2, h3, h4, h5, h6 { font-family: 'Spartan', sans-serif; font-weight: 700; }
+
+  .faq-page-wrapper { max-width: 1140px; margin: 0 auto; padding: 60px 20px; }
+
+  /* SEARCH & FILTER */
+  .faq-hero h2 { color: var(--dark-green); font-size: 2.4rem; margin-bottom: 20px; }
+  .faq-hero p { color: var(--text-muted); font-size: 1rem; margin-bottom: 30px; max-width: 600px; }
+  .search-wrap { position: relative; max-width: 500px; margin: 30px 0; }
+  .search-wrap input { width: 100%; padding: 12px 40px 12px 20px; border: 2px solid var(--border-light); border-radius: 8px; font-size: 1rem; transition: border 0.2s; }
+  .search-wrap input:focus { border-color: var(--green); outline: none; }
+  .search-icon { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; stroke: var(--text-muted); fill: none; stroke-width: 2; }
+
+  .cat-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
+  .cat-btn { 
+    background: white; border: 2px solid var(--border-light); border-radius: 25px; 
+    padding: 8px 18px; font-size: 0.9rem; font-weight: 600; 
+    color: var(--text-muted); cursor: pointer; transition: all 0.2s;
+  }
+  .cat-btn:hover { border-color: var(--green); color: var(--green); }
+  .cat-btn.active { background: var(--dark-green); border-color: var(--dark-green); color: white; }
+
+  /* FAQ SECTIONS */
+  .faq-section { margin-bottom: 50px; }
+  .faq-section-title { 
+    display: flex; align-items: center; gap: 15px; 
+    margin-bottom: 30px; padding-bottom: 15px; 
+    border-bottom: 3px solid var(--green); 
+  }
+  .faq-section-title h3 { color: var(--dark-green); font-size: 1.5rem; margin: 0; }
+  .section-icon { 
+    width: 45px; height: 45px; background: var(--dark-green); 
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 1.3rem;
+  }
+
+  /* FAQ ITEM */
+  .faq-item { 
+    background: white; border: 1px solid var(--border-light); border-radius: 8px; 
+    margin-bottom: 12px; overflow: hidden; transition: all 0.2s;
+  }
+  .faq-item:hover { box-shadow: 0 4px 12px rgba(30, 160, 94, 0.1); border-color: var(--green); }
+  .faq-item.open { border-color: var(--green); box-shadow: 0 4px 16px rgba(30, 160, 94, 0.15); }
+
+  .faq-question { 
+    width: 100%; text-align: left; padding: 18px 20px; background: none; border: none; 
+    cursor: pointer; display: flex; align-items: center; justify-content: space-between; 
+    gap: 15px; font-family: 'Spartan', sans-serif; font-size: 1rem; font-weight: 600;
+    color: var(--text-dark); transition: color 0.2s;
+  }
+  .faq-question:hover { color: var(--green); }
+  .faq-item.open .faq-question { color: var(--dark-green); }
+
+  .faq-toggle { 
+    width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
+    background: var(--bg-light); border: 1.5px solid var(--border-light); 
+    display: flex; align-items: center; justify-content: center; 
+    transition: all 0.25s; cursor: pointer;
+  }
+  .faq-toggle svg { width: 14px; height: 14px; stroke: var(--green); stroke-width: 2.5; fill: none; stroke-linecap: round; transition: transform 0.3s; }
+  .faq-item.open .faq-toggle { background: var(--dark-green); border-color: var(--dark-green); }
+  .faq-item.open .faq-toggle svg { stroke: white; transform: rotate(45deg); }
+
+  .faq-answer { display: none; padding: 0 20px 20px 20px; }
+  .faq-item.open .faq-answer { display: block; animation: fadeIn 0.25s ease; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  .faq-answer-text { 
+    font-size: 0.95rem; color: var(--text-muted); line-height: 1.8; 
+    border-top: 1px solid var(--border-light); padding-top: 15px;
+  }
+  .faq-answer-text strong { color: var(--text-dark); font-weight: 600; }
+  .faq-answer-text ul { margin: 12px 0 12px 20px; }
+  .faq-answer-text li { margin-bottom: 8px; }
+
+  .no-results { display: none; text-align: center; padding: 60px 20px; color: var(--text-muted); }
+
+  .schema-box { 
+    background: var(--dark-green); color: white; border-radius: 10px; 
+    padding: 30px; margin-top: 50px; position: relative; overflow: hidden;
+  }
+  .schema-box::before { 
+    content: 'SEO'; position: absolute; right: 20px; top: 50%; 
+    transform: translateY(-50%); font-size: 5rem; font-weight: 800; 
+    opacity: 0.05; line-height: 1;
+  }
+  .schema-box h3 { font-size: 1.2rem; margin-bottom: 12px; }
+  .schema-box p { font-size: 0.9rem; opacity: 0.95; line-height: 1.6; }
+  .schema-box code { 
+    background: rgba(255,255,255,0.1); padding: 3px 10px; 
+    border-radius: 4px; font-size: 0.85rem; font-family: monospace;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  @media (max-width: 768px) {
+    .faq-page-wrapper { padding: 40px 15px; }
+    .faq-hero h2 { font-size: 1.8rem; }
+    .cat-nav { gap: 6px; }
+    .cat-btn { padding: 6px 14px; font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div id="header"></div>
+
+<div class="faq-page-wrapper">
+
+  <!-- FAQ HERO -->
+  <div class="faq-hero">
+    <h2>Frequently Asked Questions</h2>
+    <p>Everything you need to know about our AMC and O&amp;M services for WTP, ETP, STP, FTP and water treatment infrastructure.</p>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="text" id="searchInput" placeholder="Search questions..." oninput="searchFAQ(this.value)"/>
+    </div>
+  </div>
+
+  <!-- CATEGORY FILTER -->
+  <div class="cat-nav">
+    <button class="cat-btn active" onclick="filterAll(this)">All</button>
+    <button class="cat-btn" onclick="filterCat('general', this)">General</button>
+    <button class="cat-btn" onclick="filterCat('amc', this)">AMC</button>
+    <button class="cat-btn" onclick="filterCat('onm', this)">O&amp;M</button>
+    <button class="cat-btn" onclick="filterCat('stp', this)">STP</button>
+    <button class="cat-btn" onclick="filterCat('compliance', this)">Compliance</button>
+  </div>
+
+  <div id="noResults" class="no-results">No questions found matching your search.</div>
+
+  <!-- â•â• GENERAL â•â• -->
+  <div class="faq-section" data-cat="general">
+    <div class="faq-section-title">
+      <div class="section-icon"><i class="fas fa-info-circle"></i></div>
+      <h3>General Questions</h3>
+    </div>
+
+    <div class="faq-item" data-cat="general">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What water treatment services do you provide?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        We provide end-to-end water management services including <strong>Annual Maintenance Contracts (AMC)</strong> and <strong>Operation &amp; Maintenance (O&amp;M)</strong> for Water Treatment Plants (WTP), Effluent Treatment Plants (ETP), Sewage Treatment Plants (STP), and Filtration/Fluoride Treatment Plants (FTP). Our services cover plant operation, routine and preventive maintenance, chemical dosing management, sludge handling, equipment servicing, and regulatory compliance support across industrial, commercial, municipal, and residential projects.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="general">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Which industries and sectors do you serve?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        We serve a wide range of sectors including: <ul><li><strong>Industrial:</strong> Manufacturing plants, textile units, food processing, pharmaceuticals, chemicals</li><li><strong>Municipal:</strong> City water supply systems, urban local bodies, nagar panchayats</li><li><strong>Commercial &amp; Real Estate:</strong> Residential townships, IT parks, hospitals, hotels, malls</li><li><strong>Infrastructure:</strong> Airports, highways, metro projects</li><li><strong>Government:</strong> Smart cities, Jal Jeevan Mission schemes</li></ul> Our multi-sector experience allows us to tailor O&amp;M and AMC solutions to the specific regulatory and operational requirements of each industry.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="general">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What is the difference between AMC and O&M?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        <strong>AMC (Annual Maintenance Contract)</strong> is a scheduled service agreement where we perform preventive maintenance, equipment inspection, calibration, and minor repairs at defined intervals (monthly, quarterly, half-yearly). The plant is typically operated by the client's own team.<br><br><strong>O&amp;M (Operation &amp; Maintenance)</strong> is a comprehensive contract where our trained operators run the plant on a day-to-day basis â€” monitoring parameters, dosing chemicals, handling sludge, maintaining logs, and ensuring continuous output quality â€” in addition to all maintenance activities. O&amp;M is ideal for clients who lack in-house technical expertise or prefer to outsource plant management entirely.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="general">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Do you provide emergency breakdown support?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Yes. All our AMC and O&amp;M contracts include a defined response time for emergency breakdowns. Depending on the contract tier, our response window ranges from <strong>4 to 24 hours</strong>. For critical infrastructure (municipal WTPs, hospital STPs), we offer priority contracts with guaranteed 4-hour on-site response. Emergency support includes fault diagnosis, temporary corrective measures to restore operation, and permanent repairs within agreed timeframes. 24Ã—7 helpline support is available for all active contract clients.
+      </div></div>
+    </div>
+  </div>
+
+  <!-- â•â• AMC â•â• -->
+  <div class="faq-section" data-cat="amc">
+    <div class="faq-section-title">
+      <div class="section-icon"><i class="fas fa-calendar-check"></i></div>
+      <h3>Annual Maintenance Contracts</h3>
+    </div>
+
+    <div class="faq-item" data-cat="amc">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What does a water treatment plant AMC typically include?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        A standard WTP/STP/ETP AMC with us includes: <ul><li>Scheduled preventive maintenance visits (monthly or quarterly)</li><li>Inspection and servicing of pumps, blowers, motors, and control panels</li><li>Calibration of online sensors (pH, DO, turbidity, flow meters)</li><li>Filter media inspection and backwashing</li><li>Pipe, valve, and fitting inspection for leaks and corrosion</li><li>Electrical and mechanical checks on all major equipment</li><li>Maintenance report after every visit</li><li>Recommendations for upgrades or part replacements</li></ul> Spare parts and consumables are typically quoted separately unless specified in a comprehensive AMC package.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="amc">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>How is the AMC cost for a water treatment plant calculated?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        AMC pricing is based on several factors: <ul><li><strong>Plant type and capacity</strong> (KLD â€” kilolitres per day)</li><li><strong>Technology</strong> (conventional, MBR, SBR, RO, MBBR, etc.)</li><li><strong>Number of equipment items</strong> (pumps, blowers, panels)</li><li><strong>Age and condition</strong> of the plant</li><li><strong>Visit frequency</strong> and response time requirements</li><li><strong>Comprehensive vs. non-comprehensive</strong> (parts included or excluded)</li></ul> We provide free site inspection and a detailed quote before signing any contract. AMC costs are typically <strong>8â€“15% of the plant's original installation value per year</strong>, depending on scope.
+      </div></div>
+    </div>
+  </div>
+
+  <!-- â•â• O&M â•â• -->
+  <div class="faq-section" data-cat="onm">
+    <div class="faq-section-title">
+      <div class="section-icon"><i class="fas fa-cogs"></i></div>
+      <h3>Operation &amp; Maintenance</h3>
+    </div>
+
+    <div class="faq-item" data-cat="onm">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What does full O&M of a water treatment plant involve?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Full O&amp;M means our team is responsible for the complete day-to-day functioning of your plant. This includes: <ul><li>24Ã—7 or shift-based plant operation by trained operators</li><li>Influent and effluent quality monitoring with log maintenance</li><li>Chemical procurement, dosing, and stock management</li><li>Sludge dewatering and disposal coordination</li><li>All preventive and breakdown maintenance</li><li>Regulatory sample collection and lab coordination</li><li>Monthly MIS reports and performance summaries</li><li>Liaison with CPCB/SPCB for inspections and submissions</li></ul> Under O&amp;M, the client simply monitors output quality and reviews monthly reports â€” we handle everything else.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="onm">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Can you take over O&M of a plant built by another company?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Yes, we specialise in third-party O&amp;M takeovers. We begin with a comprehensive <strong>Plant Health Audit (PHA)</strong> â€” a detailed technical assessment of the plant's current condition, equipment status, process efficiency, and compliance standing. Based on the audit findings, we provide a clear scope of remedial work needed before O&amp;M commencement, along with our proposed O&amp;M scope and pricing. This ensures there are no hidden surprises after the contract begins. We have successfully taken over plants across WTP, ETP, and STP categories from multiple original equipment manufacturers.
+      </div></div>
+    </div>
+  </div>
+
+  <!-- â•â• STP â•â• -->
+  <div class="faq-section" data-cat="stp">
+    <div class="faq-section-title">
+      <div class="section-icon"><i class="fas fa-water"></i></div>
+      <h3>Sewage Treatment Plant (STP)</h3>
+    </div>
+
+    <div class="faq-item" data-cat="stp">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Is an STP mandatory for residential societies?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Yes. As per the National Green Tribunal (NGT) orders and state-level building bylaws, STPs are mandatory for: <ul><li>Residential colonies and apartments generating <strong>more than 10 KLD of sewage</strong></li><li>Commercial establishments, hotels, hospitals, and malls above a threshold floor area</li><li>Any building connected to drainage systems discharging into water bodies</li></ul> In most Indian metros, building completion certificates are not issued without a functional STP. The treated water must meet CPCB norms for reuse (gardening, flushing) or drain discharge.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="stp">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What STP technologies do you operate and maintain?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        We have hands-on O&amp;M experience across all major STP technologies: <ul><li><strong>SBR</strong> (Sequencing Batch Reactor) â€” most common in housing societies</li><li><strong>MBR</strong> (Membrane Bioreactor) â€” high-quality output, compact footprint</li><li><strong>MBBR</strong> (Moving Bed Biofilm Reactor) â€” low sludge, easy operation</li><li><strong>Extended Aeration</strong> â€” widely used conventional biological treatment</li></ul> Regardless of the technology, our O&amp;M approach ensures treated water consistently meets <strong>BOD &lt;10 mg/L, TSS &lt;10 mg/L</strong> for Class A reuse as per CPCB standards.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="stp">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Why does our STP produce foul smell?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Odour from an STP is usually a sign of operational issues: <ul><li><strong>Insufficient aeration</strong> â€” blowers underperforming, causing anaerobic conditions</li><li><strong>Sludge build-up</strong> â€” excess sludge not being drawn off regularly</li><li><strong>Organic overloading</strong> â€” inlet load exceeds plant design capacity</li><li><strong>Grease trap bypass</strong> â€” kitchen waste entering the STP without pre-treatment</li></ul> Our O&amp;M team diagnoses the root cause and corrects it â€” typically within 48â€“72 hours of taking over a neglected plant, odour is significantly reduced through proper aeration adjustment and sludge management.
+      </div></div>
+    </div>
+  </div>
+
+  <!-- â•â• COMPLIANCE â•â• -->
+  <div class="faq-section" data-cat="compliance">
+    <div class="faq-section-title">
+      <div class="section-icon"><i class="fas fa-file-check"></i></div>
+      <h3>Compliance &amp; Reporting</h3>
+    </div>
+
+    <div class="faq-item" data-cat="compliance">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What pollution control board compliance do you help with?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        We support full compliance with CPCB (Central Pollution Control Board) and SPCB (State Pollution Control Board) requirements including: <ul><li>Maintaining effluent/treated water quality within prescribed discharge standards</li><li>Preparing and submitting monthly/annual returns to the SPCB</li><li>Managing OCEMS (Online Continuous Effluent Monitoring System) connectivity and data upload</li><li>Coordinating with NABL-accredited labs for periodic effluent analysis</li><li>Assisting during PCB inspections and responding to show-cause notices</li><li>Maintaining consent-to-operate conditions for the treatment facility</li></ul> Our O&amp;M contracts include a dedicated compliance calendar ensuring no deadline or submission is missed.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="compliance">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>What happens if our treated water fails to meet CPCB discharge norms?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Non-compliance with CPCB/SPCB effluent standards can result in: <ul><li>Show-cause notices and penalties under the Water Pollution Act</li><li>Closure orders for the industrial unit</li><li>Environmental compensation assessed under NGT directions</li><li>Criminal liability for directors and responsible officers in repeat violations</li></ul> Under our O&amp;M contracts, we take operational responsibility for maintaining treated water quality within prescribed norms. If an exceedance occurs, we initiate immediate corrective action, document the event with root cause analysis, and provide supporting records for regulatory communication. Our track record shows <strong>zero consent violations</strong> for plants under continuous O&amp;M management.
+      </div></div>
+    </div>
+
+    <div class="faq-item" data-cat="compliance">
+      <button class="faq-question" onclick="toggle(this)">
+        <span>Do you provide water quality testing and lab reports?</span>
+        <span class="faq-toggle"><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg></span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-text">
+        Yes. We offer in-house field testing for key parameters (pH, turbidity, DO, chlorine residual) as part of daily operations under O&amp;M contracts. For regulatory submissions and comprehensive analysis, we coordinate with <strong>NABL-accredited third-party laboratories</strong> to conduct inlet and outlet sample testing for the full parameter suite required by CPCB/SPCB. Laboratory reports are shared with clients and archived for compliance documentation. For WTPs supplying drinking water, we also coordinate testing against <strong>IS:10500</strong> and <strong>WHO Guidelines for Drinking Water Quality</strong> standards.
+      </div></div>
+    </div>
+  </div>
+
+</div>
+
+
+
+    <section class="feature-section centred sec-pad-2" style="margin-top: 40px;">
+        <div class="auto-container">
+            <div class="sec-title"><h1>Our Esteemed Clients</h1></div>
+            <div class="four-item-carousel owl-carousel owl-theme owl-dots-none owl-nav-none">
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/1.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/2.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/3.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/4.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/5.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/6.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/7.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/8.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/9.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/10.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/11.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/12.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/13.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/14.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/15.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/16.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/17.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/18.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/19.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/20.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/21.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/22.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/23.webp" alt=""></figure></div></div></div>
+                <div class="feature-block-one"><div class="inner-box"><div class="icon-box"><figure class="author-thumb"><img src="assets/img/home/clientel/25.webp" alt=""></figure></div></div></div>
+            </div>
+        </div>
+    </section><!-- Footer -->
+<div id="footer"></div>
+
+<script src="js/jquery.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="assets/js/owl.js"></script>
+<script src="assets/js/wow.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="js/load.js"></script>
+
+<script>
+  function toggle(btn) {
+    const item = btn.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  function filterCat(cat, btn) {
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('searchInput').value = '';
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.style.display = item.dataset.cat === cat ? '' : 'none';
+    });
+    document.querySelectorAll('.faq-section').forEach(sec => {
+      const visible = sec.querySelectorAll(`.faq-item[data-cat="${cat}"]`).length > 0;
+      sec.style.display = visible ? '' : 'none';
+    });
+    document.getElementById('noResults').style.display = 'none';
+  }
+
+  function filterAll(btn) {
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('searchInput').value = '';
+    document.querySelectorAll('.faq-item, .faq-section').forEach(el => el.style.display = '');
+    document.getElementById('noResults').style.display = 'none';
+  }
+
+  function searchFAQ(query) {
+    const q = query.toLowerCase().trim();
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    document.querySelector('.cat-btn').classList.add('active');
+
+    if (!q) {
+      document.querySelectorAll('.faq-item, .faq-section').forEach(el => el.style.display = '');
+      document.getElementById('noResults').style.display = 'none';
+      return;
+    }
+
+    let anyVisible = false;
+    document.querySelectorAll('.faq-section').forEach(sec => {
+      let secVisible = false;
+      sec.querySelectorAll('.faq-item').forEach(item => {
+        const text = item.innerText.toLowerCase();
+        const match = text.includes(q);
+        item.style.display = match ? '' : 'none';
+        if (match) { secVisible = true; anyVisible = true; }
+      });
+      sec.style.display = secVisible ? '' : 'none';
+    });
+
+    document.getElementById('noResults').style.display = anyVisible ? 'none' : 'block';
+  }
+</script>
+</body>
+</html>

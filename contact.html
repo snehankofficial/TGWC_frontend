@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+    <title>Contact || TGWC: Water Services Company</title>
+
+    <!-- Fav Icon -->
+    <link rel="icon" href="assets/img/logo/logo-TGWC.png" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/font-awesome-all.css" rel="stylesheet">
+    <link href="assets/css/flaticon.css" rel="stylesheet">
+    <link href="assets/css/owl.css" rel="stylesheet">
+    <link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
+    <link href="assets/css/animate.css" rel="stylesheet">
+    <link href="assets/css/jquery-ui.css" rel="stylesheet">
+
+
+    <style>
+        .gmgr-hero-slider {
+        position: relative;
+    }
+    
+    .gmgr-hero-slide {
+        position: relative;
+        height: 100vh;
+    }
+    
+    .gmgr-hero-img {
+        width: 100%;
+        height: 100vh;
+        object-fit: cover;
+    }
+    
+    .gmgr-hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0,0,0,0.5);
+    }
+    
+    .content-box {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    
+    .hero-big-text {
+        color: #fff;
+        font-size: 100px;
+        font-weight: 700;
+        opacity: 0.9;
+        text-align: center;
+    }
+    
+    
+    
+    /* MOBILE */
+    @media (max-width: 768px) {
+        .hero-big-text {
+            font-size: 40px;
+        }
+    }
+    
+    /* --------------- */
+    .map-responsive {
+        position: relative;
+        width: 100%;
+        padding-bottom: 40%; /* controls height */
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    }
+    
+    .map-responsive iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+    
+    /* --------------------- */
+    /* Fix section overlap */
+    .cta-section {
+        position: relative;
+        z-index: 2;
+        margin-top: 60px;
+    }
+    
+    /* Fix pattern layer blocking content */
+    .cta-section .pattern-layer {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+    
+    .cta-section .container {
+        position: relative;
+        z-index: 2;
+    }
+    
+    /* Fix image cutting on mobile */
+    .cta-section .image-box img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+    
+    /* Fix spacing on mobile */
+    @media (max-width: 768px) {
+        .cta-section {
+            margin-top: 40px;
+            padding: 40px 0;
+        }
+    
+        .cta-section .image-box {
+            margin-bottom: 20px;
+        }
+    }
+    </style>
+
+    <!-- CSS -->
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <link href="assets/css/owl.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet">
+
+
+    <style>
+        /* FIX CTA SECTION RESPONSIVENESS */
+
+.cta-section {
+  position: relative;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+/* REMOVE breaking desktop styles */
+.cta-section .image-box {
+  margin-right: 0; /* remove fixed spacing */
+  text-align: center;
+}
+
+/* IMPORTANT FIX */
+.cta-section .image-box img {
+  max-width: 100% !important;  /* override max-width: none */
+  height: auto;
+  float: none !important;      /* remove float */
+  display: inline-block;
+}
+
+/* CONTENT SPACING */
+.content_block_3 .content-box {
+  padding: 0 15px;
+}
+
+/* LIST FIX */
+.content_block_3 .content-box .list {
+  padding-left: 0;
+}
+
+.content_block_3 .content-box .list li {
+  padding-left: 30px;
+  font-size: 15px;
+}
+
+/* PATTERN FIX (avoid overflow on mobile) */
+.cta-section .pattern-layer div {
+  max-width: 100%;
+}
+
+/* ========================= */
+/* RESPONSIVE BREAKPOINTS */
+/* ========================= */
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .cta-section {
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  .cta-section .image-box {
+    margin-bottom: 20px;
+  }
+
+  .content_block_3 .content-box {
+    text-align: center;
+  }
+}
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 991px) {
+  .cta-section .image-box {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  .content_block_3 .content-box {
+    text-align: center;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 992px) {
+  .cta-section .image-box {
+    text-align: right;
+  }
+
+  .content_block_3 .content-box {
+    text-align: left;
+  }
+}
+
+
+    .fixed-header{
+    z-index: 999;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+@media only screen and (max-width: 700px) {
+    .main-header {
+        padding: 0px 0px 0px 0px;
+    }
+}
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+<div>
+       <header class="main-header fixed-header" style="position: fixed;">
+
+    <div class="header-lower">
+        <div class="outer-box" style="justify-content: space-between; background-color:white;">
+            <div class="logo-box">
+                <figure class="logo">
+                    <a href="index.html">
+                        <img src="assets/img/logo/NEW-LOGO.png" alt="">
+                    </a>
+                </figure>
+            </div>
+
+            <div class="menu-area clearfix">
+                <!--Mobile Navigation Toggler-->
+                <div class="mobile-nav-toggler">
+                    <i class="icon-bar"></i>
+                    <i class="icon-bar"></i>
+                    <i class="icon-bar"></i>
+                </div>
+                <nav class="main-menu navbar-expand-md navbar-light">
+                    <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                        <ul class="navigation clearfix">
+                            <li><a href="index.html">HOME</a></li>
+                            <li><a href="about.html">ABOUT US</a></li>
+                            <li><a href="AMC.html">AMC</a></li>
+                            <li><a href="OM-services.html">O&M</a></li>
+                            <li><a href="bwt.html">BWT</a></li>
+                            <li><a href="greenwater360.html">GREEN WATER 360</a></li>
+                            <li><a href="contact.html">CONTACT US</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="nav-right" style="gap: 12px;">
+                <li class="cart-box">
+                    <a href="cart.html">
+                        <i class="fal fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </div>
+        </div>
+    </div>
+
+    <!--Mobile Menu-->
+    <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="menu-box">
+            <div class="close-btn"><i class="fas fa-times"></i></div>
+            <div class="menu-outer"></div>
+        </div>
+    </div>
+
+    <!--sticky Header-->
+    <div class="sticky-header">
+        <div class="outer-box">
+            <div class="logo-box">
+                <figure class="logo"><a href="index.html"><img src="assets/img/logo/NEW-LOGO.png" alt=""></a></figure>
+            </div>
+            <div class="menu-area clearfix">
+                <!--Mobile Navigation Toggler-->
+                <div class="mobile-nav-toggler">
+                    <i class="icon-bar"></i>
+                    <i class="icon-bar"></i>
+                    <i class="icon-bar"></i>
+                </div>
+                <nav class="main-menu clearfix">
+                    <ul class="navigation clearfix">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="AMC.html">AMC</a></li>
+                        <li><a href="OM-services.html">O&M</a></li>
+                        <li><a href="bwt.html">BWT</a></li>
+                        <li><a href="greenwater360.html">GREEN WATER 360</a></li>
+                        <li><a href="contact.html">CONTACT US</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <ul class="nav-right" style="gap: 12px;">
+                <li class="cart-box">
+                    <a href="cart.html">
+                        <i class="fal fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+</header>
+</div>
+
+
+
+    <!-- <section class="gmgr-plant-hero">
+
+        <img src="assets/img/home/BANNER-1B.webp" class="gmgr-plant-hero-bg" alt="Plant Maintenance">
+
+        <div class="gmgr-plant-hero-overlay"></div>
+
+
+
+    </section> -->
+
+    <!-- HERO SLIDER -->
+<section class="gmgr-hero-slider">
+
+    <div class="gmgr-hero-carousel owl-carousel">
+
+        <!-- SLIDE 1 -->
+        <div class="gmgr-hero-slide">
+            <img src="assets/img/contact/CONTACT-US-W.webp" class="gmgr-hero-img" alt="">
+            <div class="gmgr-hero-overlay"></div>
+
+            <div class="gmgr-plant-hero-container">
+                <div class="gmgr-plant-hero-content">
+
+                    <h1 class="gmgr-plant-hero-title">
+                        Is Your Plant Running Efficiently?
+                    </h1>
+
+                    <h2 class="gmgr-plant-hero-subtitle">
+                        Expert STP, ETP & Water Treatment Plant Maintenance Services
+                    </h2>
+
+                    <ul class="gmgr-plant-hero-features">
+                        <li>Experienced Technical Team</li>
+                        <li>Reliable AMC Services</li>
+                        <li>Fast Response Time</li>
+                        <li>Compliance & Efficiency Focus</li>
+                    </ul>
+
+                    <div class="gmgr-plant-hero-buttons">
+                        <a href="#form-contact" class="gmgr-plant-hero-btn-primary">
+                            Get Free Consultation
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="gmgr-hero-slide">
+            <img src="assets/img/contact/CONTACT-US-SLider.png" class="gmgr-hero-img" alt="">
+            
+            <div class="content-box d-flex align-items-center justify-content-center">
+                <h1 class="hero-big-text">Contact Us!</h1>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CUSTOM NAV -->
+    <div class="gmgr-hero-nav">
+        <button class="gmgr-hero-prev">&lt;</button>
+        <button class="gmgr-hero-next">&gt;</button>
+    </div>
+
+</section>
+
+
+    <!-- contact-style-two -->
+<section class="contact-style-two">
+    <div class="auto-container">
+        <div class="row clearfix">
+
+            <!-- CONTACT INFO -->
+            <div class="col-lg-5 col-md-12 info-column">
+                <div class="info-inner">
+                    <div class="shape" style="background-image: url(assets/images/shape/shape-42.png);"></div>
+
+                    <h3>Contact Information</h3>
+
+                    <ul class="info-list clearfix">
+
+                        <!-- DELHI -->
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h5>Head Office</h5>
+                            <p>
+                                <strong>GMGR Center</strong><br>
+                                J-3 Block B1,<br>
+                                Mohan Cooperative Industrial Estate,<br>
+                                Mathura Road, New Delhi - 110044
+                            </p>
+                        </li>
+
+                        <!-- MUMBAI -->
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h5>Mumbai Location</h5>
+                            <p>
+                                <strong>Quest Coworks</strong><br>
+                                Technopolis Knowledge Park,<br>
+                                Mahakali Caves Road,<br>
+                                Andheri East, Mumbai - 400093
+                            </p>
+                        </li>
+
+                        <!-- EMAIL -->
+                        <li>
+                            <i class="fas fa-envelope-open"></i>
+                            <h5>Email Us</h5>
+                            <p>
+                                <a href="mailto:info@thegreenwatercompany.com">
+                                    info@thegreenwatercompany.com
+                                </a>
+                            </p>
+                        </li>
+
+                        <!-- PHONE -->
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <h5>Call for Help</h5>
+                            <p>
+                                <a href="tel:+911147428492">+91-11-47428492</a>
+                            </p>
+                            <p>
+                                <a href="tel:++918130913999">+91 8130913999</a>
+                            </p>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FORM -->
+            <div class="col-lg-7 col-md-12 form-column">
+                <div class="form-inner" id="form-contact">
+                    <h3>Request a Proposal</h3>
+
+                    <form id="contact-form" class="default-form">
+
+                        <div class="row clearfix">
+
+                            <div class="col-lg-6 form-group">
+                                <input type="text" name="username" placeholder="Your Name" required>
+                            </div>
+
+                            <div class="col-lg-6 form-group">
+                                <input type="email" name="email" placeholder="Email Address" required>
+                            </div>
+
+                            <div class="col-lg-6 form-group">
+                                <input type="tel" name="phone" placeholder="Phone Number" required>
+                            </div>
+
+                            <div class="col-lg-6 form-group">
+                                <input type="text" name="subject" placeholder="Subject" required>
+                            </div>
+
+                            <div class="col-lg-12 form-group">
+                                <textarea name="message" placeholder="Leave a Message" rows="5" required></textarea>
+                            </div>
+
+                            <div class="col-lg-12 form-group message-btn">
+                                <button class="theme-btn btn-one" type="submit">
+                                    Submit Now
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- contact-style-two end -->
+
+
+    <!-- google-map-section -->
+<section class="google-map-section">
+    <div class="auto-container">
+        <div class="map-inner">
+
+            <div class="map-responsive">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.7253929164294!2d77.29419589999999!3d28.51790859999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce75ff20d987d%3A0x5800700c7267e044!2sThe%20Green%20Water%20Company!5e0!3m2!1sen!2sin!4v1775893026439!5m2!1sen!2sin"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- google-map-section -->
+
+
+
+
+
+<section class="cta-section bg-color-2 py-5">
+    <div class="pattern-layer">
+        <div class="pattern-1" style="background-image: url(assets/images/shape/shape-10.png);"></div>
+        <div class="pattern-2" style="background-image: url(assets/images/shape/shape-2.png);"></div>
+        <div class="pattern-3" style="background-image: url(assets/images/shape/shape-33.png);"></div>
+        <div class="pattern-4" style="background-image: url(assets/images/shape/shape-34.png);"></div>
+    </div>
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- IMAGE COLUMN -->
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0 text-center">
+                <figure class="image-box wow slideInLeft"
+                        data-wow-delay="0ms"
+                        data-wow-duration="1500ms">
+                    <img src="assets/img/contact/contact-us-banneer.animate.2.png" 
+                         alt="Contact Banner" 
+                         class="img-fluid">
+                </figure>
+            </div>
+
+            <!-- CONTENT COLUMN -->
+            <div class="col-lg-6 col-md-12 text-center text-lg-start">
+                <div class="content_block_3">
+                    <div class="content-box">
+
+                        <div class="sec-title light mb-3">
+                            <h2 class="fw-bold">
+                                Ready? Still thinking? Let's make it simple.
+                            </h2>
+                        </div>
+
+                        <div class="text mb-3">
+                            <p class="mb-0">
+                                Let experts handle operations while you focus on what truly matters.
+                            </p>
+                        </div>
+
+                        <ul class="list-unstyled mb-4">
+                            <li>✔ Free Consultation</li>
+                            <li>✔ Book a visit @ ₹1,500 + GST</li>
+                        </ul>
+
+                        <div class="btn-box">
+                            <a href="service.html" class="btn btn-success px-4 py-2">
+                                Get Started
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="feature-section centred sec-pad-2">
+    <div class="auto-container">
+
+        <!-- Moved outside carousel -->
+        <h1 class="sec-title" style="text-transform: none;
+    font-weight: 400;
+    padding-bottom: 33px;
+    position: relative;
+    display: block;
+    font-size: 40px;
+    line-height: 55px;
+    font-weight: 700;
+    color: #6db5e7;">Our Esteemed Clients</h1>
+
+        <div class="four-item-carousel owl-carousel owl-theme owl-dots-none owl-nav-none">
+
+            <!-- Item 1 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/1.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/2.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/3.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/4.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/5.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/6.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/7.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="feature-block-one">
+                <div class="inner-box">
+                    <div class="icon-box">
+                        <figure class="author-thumb">
+                            <img src="assets/img/home/clientel/8.webp" alt="">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/11.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/12.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/13.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/14.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/15.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/16.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/17.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/18.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/19.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/20.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/21.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/22.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/23.webp" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/AMC/LODHA.png" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="feature-block-one">
+                                <div class="inner-box">
+                                    <div class="icon-box">
+                                        <figure class="author-thumb">
+                                            <img src="assets/img/home/clientel/clientel27.png" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            
+
+            <!-- Add rest (9–25) SAME WAY (no cloned/active classes) -->
+
+        </div>
+    </div>
+</section>
+
+    
+    <!-- Footer will load here -->
+    <div id="footer"></div>
+
+             <!-- Scroll to top -->
+<button class="scroll-top scroll-to-target" style="top: 85vh;">
+    <li>
+                    <a href="https://wa.me/918130913999 " target="_blank">
+                        <i class="fab fa-whatsapp" style="color: green; font-size: 30px;"></i>
+                    </a>
+                </li>
+    <!-- <span class="fal fa-angle-up"></span> -->
+</button>
+
+    <script src="js/load.js"></script>
+
+
+    <!-- ================= JS FILES (VERY IMPORTANT) ================= -->
+
+    <!-- 1. jQuery -->
+    <script src="assets/js/jquery.js"></script>
+
+    <!-- 2. Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- 3. Owl Carousel -->
+    <script src="assets/js/owl.js"></script>
+
+    <!-- 4. Other plugins -->
+    <script src="assets/js/wow.js"></script>
+
+    <!-- 5. Main script -->
+    <script src="assets/js/script.js"></script>
+
+
+    <!-- ================= CUSTOM INIT ================= -->
+
+    <script>
+        $(document).ready(function () {
+
+            // Hero Slider
+            $(".gmgr-hero-carousel").owlCarousel({
+                items: 1,
+                loop: true,
+                autoplay: true,
+                nav: false,
+                dots: true
+            });
+
+            // Custom buttons
+            $(".gmgr-hero-next").click(function () {
+                $(".gmgr-hero-carousel").trigger('next.owl.carousel');
+            });
+
+            $(".gmgr-hero-prev").click(function () {
+                $(".gmgr-hero-carousel").trigger('prev.owl.carousel');
+            });
+
+        });
+        
+        $(document).ready(function () {
+
+    $('.four-item-carousel').owlCarousel({
+        loop: true,
+        margin: 30,
+        nav: false,
+        dots: false,
+
+        autoplay: true,
+        autoplayTimeout: 2000,
+        autoplayHoverPause: true,
+
+        smartSpeed: 800,
+
+        responsive: {
+            0: { items: 2 },
+            600: { items: 3 },
+            1000: { items: 4 }
+        }
+    });
+
+});
+
+// ---------------------------//
+$(document).ready(function(){
+
+    var owl = $(".gmgr-hero-carousel");
+
+    owl.owlCarousel({
+        items: 1,
+        loop: true,
+        autoplay: true,
+        autoplayTimeout: 4000,
+        autoplayHoverPause: true,
+        nav: false,
+        dots: true,
+        smartSpeed: 800
+    });
+
+    // CUSTOM NAV
+    $(".gmgr-hero-next").click(function(){
+        owl.trigger("next.owl.carousel");
+    });
+
+    $(".gmgr-hero-prev").click(function(){
+        owl.trigger("prev.owl.carousel");
+    });
+
+});
+
+// -------------------------//
+
+$("#contact-form").on("submit", function(e){
+    e.preventDefault();
+
+    $.ajax({
+        url: "sendmail.php", // create this file on server
+        type: "POST",
+        data: $(this).serialize(),
+        success: function(response){
+            alert("Message sent successfully!");
+            $("#contact-form")[0].reset();
+        },
+        error: function(){
+            alert("Something went wrong!");
+        }
+    });
+});
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>
